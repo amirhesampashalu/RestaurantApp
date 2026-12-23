@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FoodOrderingPlatform.Application/FoodOrderingPlatform.Application.csproj" />
+    <Project Path="src/FoodOrderingPlatform.Domain/FoodOrderingPlatform.Domain.csproj" />
+    <Project Path="src/FoodOrderingPlatform.Infrastructure/FoodOrderingPlatform.Infrastructure.csproj" />
+    <Project Path="src/FoodOrderingPlatform.Web/FoodOrderingPlatform.Web.csproj" />
+  </Folder>
+</Solution>

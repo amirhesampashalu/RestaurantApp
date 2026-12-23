@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- فقط برای IdentityUser/IdentityRole base classes -->
+    <PackageReference Include="Microsoft.Extensions.Identity.Stores" Version="$(IdentityVersion)" />
+  </ItemGroup>
+
+</Project>

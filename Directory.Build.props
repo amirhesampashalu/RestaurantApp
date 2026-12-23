@@ -1,0 +1,21 @@
+<Project>
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>FoodOrderingPlatform</RootNamespace>
+
+    <EfCoreVersion>9.0.4</EfCoreVersion>
+    <IdentityVersion>9.0.4</IdentityVersion>
+    <SerilogVersion>4.2.0</SerilogVersion>
+    <SerilogSinksConsoleVersion>5.0.0</SerilogSinksConsoleVersion>
+    <SerilogSinksFileVersion>5.0.0</SerilogSinksFileVersion>
+    <SerilogAspNetCoreVersion>8.0.0</SerilogAspNetCoreVersion>
+    <SerilogSinksMssqlServerVersion>6.3.0</SerilogSinksMssqlServerVersion>
+    <AutoMapperVersion>13.0.1</AutoMapperVersion>
+    <FluentValidationVersion>11.9.0</FluentValidationVersion>
+    <FluentValidationAspNetCoreVersion>11.3.0</FluentValidationAspNetCoreVersion>
+    <NewtonsoftJsonVersion>13.0.3</NewtonsoftJsonVersion>
+    <MicrosoftExtensionsVersion>9.0.4</MicrosoftExtensionsVersion>
+  </PropertyGroup>
+</Project>
